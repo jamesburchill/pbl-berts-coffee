@@ -8,7 +8,13 @@ Bert buys packaging. This repository is for the coffee company’s purchasing ru
 
 This fictional business is part of James Burchill’s [Programmable Business Lab](https://theprogrammablebusiness.com/#lab). Bert starts as both owner and manager. The company keeps its orders and obligations if the owner, manager, AI model or host changes.
 
-**Status: proposed scenario.** The figures below are simulated. This repository currently contains the brief. There’s no runnable configuration or test result yet.
+## Business definition
+
+[Business settings and rules](business.json) and [website copy and branding](website.json) are the version 1 inputs for this fictional business. These files are inert JSON. The private lab supplies the runtime and validates both files. They contain no live account data or credentials.
+
+Prices, cash and spending limits use integer CAD cents. Quantities count individual bags. Days use the simulation clock, starting at zero. The mandate expires at the start of its specified day. The owner and manager are separate appointments even when their identifiers match.
+
+The opening requirement is daily consumption multiplied by target days, less opening stock. The buyer considers only offers for the entire requirement within its deadline, cash reserve and cumulative spending limit. The lowest feasible price wins, with listing order breaking ties.
 
 ## Work through the order
 

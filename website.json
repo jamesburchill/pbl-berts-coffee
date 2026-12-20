@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "ink": "#30221d",
+  "paper": "#faeed9",
+  "accent": "#e86a37",
+  "category": "Wholesale coffee",
+  "headline": [
+    "Fresh off",
+    "the roast."
+  ],
+  "intro": "We roast whole beans for café shelves. Our 250 g house blend leaves the roastery in small batches, each in a bag with a one-way valve.",
+  "item": "House blend",
+  "size": "Whole beans",
+  "heading": "Our packaging brief",
+  "detail": "We source 250 g valve bags. We compare the cost of the whole order and check that every bag can arrive before our stock runs out.",
+  "action": "Review a quote",
+  "brand": "Bert’s",
+  "tag": "WHOLE BEANS",
+  "weight": "250 G",
+  "theme": "roast"
+}

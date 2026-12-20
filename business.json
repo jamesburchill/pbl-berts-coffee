@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "c71",
+  "name": "Bert’s Coffee Co.",
+  "shortName": "Bert",
+  "slug": "bert",
+  "domain": "bert.theprogrammablebusiness.com",
+  "role": "buyer",
+  "objective": "Maintain target stock at the lowest feasible cost",
+  "product": "bag-250g-valve",
+  "unit": "bag",
+  "units": "bags",
+  "currency": "CAD",
+  "opening": {
+    "cash": 5000000,
+    "stock": 2000
+  },
+  "rules": {
+    "daily": 400,
+    "days": 30,
+    "reserve": 1000000,
+    "limit": 250000,
+    "deadline": 4
+  },
+  "owner": "u61",
+  "manager": "u61",
+  "mandate": {
+    "until": 10,
+    "scope": [
+      "award",
+      "pay"
+    ]
+  },
+  "agent": {
+    "name": "Bert · Purchasing",
+    "strategy": "cheapest-feasible",
+    "memory": "cold",
+    "driver": "reference",
+    "endpoint": "/quotes"
+  }
+}
